@@ -112,7 +112,7 @@ class SignedXml
     /**
      * @inheritdoc
      */
-    public function getPublicKey(DOMDocument $doc = null)
+    public function getPublicKey(?DOMDocument $doc = null)
     {
         if ($doc) {
             $this->setPublicKeyFromNode($doc);
